@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Hello World</title>
+    <script src="today.js"></script>
+    <style>
+        /* body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+        }
+        h1 {
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        } */
+         #heading{
+            background-color: brown;
+            text-align: center;
+            color: #fff;
+            padding: 10px;
+         }
+         #b1{
+            width: 100px;
+            background-color: green;
+            color: #fff;
+            border-radius: 30px;
+            padding: 10px;
+            
+         }
+         #b2{
+            width: 100px;
+            background-color: red;
+            color: #fff;
+            border-radius: 30px;
+            padding: 10px;
+            
+         }
+    </style>
+</head>
+<body>
+    <h1 id="heading">Is Javascript is easy ?</h1>
+    <!-- inline script within tag* -->
+    <button id="b1">Welcome</button>
+    <button id="b2">NO</button>
+</body>
+
+<!-- Internal Javascript within ht,l file using(script) -->
+<script>
+    document.getElementById("b1").onclick = function(){
+        document.getElementById("heading").innerHTML = "Yes javascript is easy guys"
+    }
+
+    document.getElementById("b2").onclick = function(){
+        document.getElementById("heading").innerHTML = "No, if yoy are not practice"
+    }
+</script>
+</html>
